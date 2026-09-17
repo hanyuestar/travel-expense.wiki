@@ -22,8 +22,8 @@
 
 ## 镜像来源
 
-- GitHub Container Registry：`ghcr.io/hanyuestar/travel-expense:v1.0.8`（或 `:latest`）
-- Docker Hub：`kyson666/travel-expense:v1.0.8`（或 `:latest`）
+- GitHub Container Registry：`ghcr.io/hanyuestar/travel-expense:v1.0.9`（或 `:latest`）
+- Docker Hub：`kyson666/travel-expense:v1.0.9`（或 `:latest`）
 
 > 全栈单镜像（Node + 内置前端静态，端口 3000 直出），数据落挂载卷 `app.db`（SQLite）。仓库代码与镜像均通过 GitHub Actions 自动构建（推送 `v*.*.*` tag 即触发双注册表发布）。详见[[部署指南]]。
 
