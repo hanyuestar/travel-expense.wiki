@@ -2,6 +2,10 @@
 
 欢迎来到 travel-expense 文档中心。
 
+![工作台](https://raw.githubusercontent.com/hanyuestar/travel-expense/main/screenshots/01-workbench.png)
+
+*工作台：路线卡片显示「流水 N 笔」徽标与「＋ 记一笔」直达入口，下方为年度统计与分类占比。*
+
 ## 本版新增（v1.1.0）
 - **逐笔消费流水**：每条路线逐笔记账，9 类花费自动汇总，总额 / 人均 / 预算实时更新。
 - **AA 分账**：登记同行人，指定付款人与分摊人，算出每人实付 / 应负担 / 差额与**最少转账方案**（笔数 ≤ 人数 − 1）。
