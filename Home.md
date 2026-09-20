@@ -2,7 +2,7 @@
 
 欢迎来到 travel-expense 文档中心。
 
-![工作台](https://raw.githubusercontent.com/hanyuestar/travel-expense/main/screenshots/01-workbench.png)
+![工作台](https://cdn.jsdelivr.net/gh/hanyuestar/travel-expense@main/screenshots/01-workbench.png)
 
 *工作台：路线卡片显示「流水 N 笔」徽标与「＋ 记一笔」直达入口，下方为年度统计与分类占比。*
 
