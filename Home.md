@@ -38,4 +38,12 @@
 
 ## 版权与署名
 
-Copyright © Kyson. 本仓库为开源示例项目，仅供学习与交流使用。
+本项目由 **hanyuestar 独立设计并开发**，采用 **MIT License + 附加署名条款**：
+
+- **随便用、随便改、可商用，但请保留我的名字** —— 使用者与 Fork／衍生分支**必须完整保留原作者署名**，不得移除、遮盖、替换或伪造；
+- 修改后再分发请注明「基于 hanyuestar/travel-expense 修改」，且不得暗示为原作者官方版本；
+- 完整条款见仓库根目录的 `LICENSE`（纯 MIT）与 `LICENSE-ADDITIONAL.md`（附加署名条款 + 第三方组件声明 + 免责声明）。
+
+**合作与联系**：hanyueppy@foxmail.com ｜ 问题反馈：[GitHub Issues](https://github.com/hanyuestar/travel-expense/issues)
+
+> ℹ️ 此前「仅供学习与交流使用」的表述已作废：本项目按 MIT 允许商业使用，唯一硬性要求是保留原作者署名。
