@@ -1,15 +1,17 @@
 # 安卓客户端 APK 下载
 
-安卓 APP（Capacitor 原生壳）已发布 **v1.1.3**，服务器地址已内置，打开即用。
+安卓 APP（Capacitor 原生壳）已发布 **v1.1.4**，服务器地址已内置，打开即用。
 
 ## 下载
-- **直接下载**：[app-debug.apk（v1.1.3）](https://github.com/hanyuestar/travel-expense/releases/download/v1.1.3/app-debug.apk)
-- 备用地址（Release 页面）：<https://github.com/hanyuestar/travel-expense/releases/tag/v1.1.3>
+- **直接下载**：[app-debug.apk（v1.1.4）](https://github.com/hanyuestar/travel-expense/releases/download/v1.1.4/app-debug.apk)
+- 备用地址（Release 页面）：<https://github.com/hanyuestar/travel-expense/releases/tag/v1.1.4>
 
 ## 安装
 1. 将 `app-debug.apk` 传到手机（或直接用手机浏览器打开上面的下载链接）。
 2. 允许「未知来源」应用安装（设置 → 安全 → 安装未知应用 → 允许对应来源）。
 3. 点击安装，打开即用——**无需填写服务器地址**。
+
+> ℹ️ 每次发版**无需重新下载 APK**：App 启动时会自动热更新 Web 层（离线记账等功能随服务端升级即到）。仅当原生壳有改动时才需要装新包。
 
 ## 服务端配合（关键）
 APP 跨域直连你的自托管服务器，需要服务端开启：
