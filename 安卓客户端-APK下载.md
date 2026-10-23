@@ -3,8 +3,8 @@
 安卓 APP（Capacitor 原生壳）已发布 **v1.1.5**，服务器地址已内置，打开即用。
 
 ## 下载
-- **直接下载**：[app-release.apk（v1.1.5）](https://github.com/hanyuestar/travel-expense/releases/download/v1.1.5/app-release.apk)
-- 备用地址（Release 页面）：<https://github.com/hanyuestar/travel-expense/releases/tag/v1.1.5>
+- **直接下载**：[app-release.apk（v1.1.5）](https://github.com/Kyson-666/travel-expense/releases/download/v1.1.5/app-release.apk)
+- 备用地址（Release 页面）：<https://github.com/Kyson-666/travel-expense/releases/tag/v1.1.5>
 
 ## 安装
 1. 将 `app-debug.apk` 传到手机（或直接用手机浏览器打开上面的下载链接）。
